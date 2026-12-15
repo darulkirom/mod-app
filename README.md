@@ -2,11 +2,18 @@
 
 Repo untuk modifikasi aplikasi Android (mod APK).
 
+## Project APK Inspector
+
+Project Android Kotlin di repo ini menyediakan APK Inspector sederhana untuk membaca nama aplikasi, package, versi, permission, dan fingerprint SHA-256 sertifikat APK yang dipilih. File diproses lokal di perangkat.
+
+GitHub Actions membangun APK debug pada setiap push ke `main`, pull request, atau saat dijalankan manual. Unduh hasilnya di halaman **Actions** pada artifact `apk-inspector-debug`.
+
 ## Isi repo
 
 - APK asli NETXTV dalam beberapa bagian di `netxtv/`
 - APK hasil mod di `netxtv/modded/`, juga dalam beberapa bagian agar tiap file di bawah batas upload GitHub
 - Patch modifikasi Smali di `netxtv/modded/changes.patch`
+- Source project APK Inspector di `app/`
 
 ## APK hasil mod
 
